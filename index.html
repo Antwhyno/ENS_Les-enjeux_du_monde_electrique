@@ -26,6 +26,9 @@
       </div>
 
       <div class="topbar__actions">
+        <a href="#anatomie-3d" class="btn btn--glass btn--sm">
+          Modèle&nbsp;3D
+        </a>
         <button type="button" class="btn btn--glass btn--sm" data-open-gallery="0">
           22&nbsp;photos
         </button>
@@ -43,7 +46,7 @@
     <!-- ===================================================================
          HERO — PROBLÉMATIQUE & DEUX CHAÎNES PARALLÈLES
          =================================================================== -->
-    <section class="hero" id="introduction" data-theme="dark" data-chapter="Problématique · La dette écologique">
+    <section class="hero" id="introduction" data-theme="dark" data-chapter="Problématique · Est ce que les voitures electriques sont vraiment une solution au rechauffement climatique ?">
       <div class="hero__backdrop" aria-hidden="true">
         <img src="img_production/usine%20batt.jpg" alt="" class="hero__bg-img" />
         <div class="hero__scrim"></div>
@@ -62,8 +65,8 @@
             Avant même son premier kilomètre, la fabrication d'une voiture électrique concentre l'essentiel de sa <strong>« dette écologique »</strong> et de ses tensions humaines : deux chaînes industrielles parallèles — carrosserie classique et filière minière, chimique et électronique — parcourent toute la planète.
           </p>
           <div class="hero__cta-row">
-            <a href="#dette-carbone" class="btn btn--primary">
-              Explorer les 6 étapes <span class="btn__arrow" aria-hidden="true">↓</span>
+            <a href="#anatomie-3d" class="btn btn--primary">
+              Explorer la voiture en 3D <span class="btn__arrow" aria-hidden="true">↓</span>
             </a>
             <button type="button" class="btn btn--glass" data-open-dossier="dette-carbone">
               Lire la fiche d'introduction <span class="btn__arrow" aria-hidden="true">→</span>
@@ -105,6 +108,78 @@
             </div>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SCÈNE 3D LIBRE — ANATOMIE D'UNE VOITURE ÉLECTRIQUE (STYLE TESLA)
+         =================================================================== -->
+    <section class="band band--dark ev3d-section" id="anatomie-3d" data-theme="dark" data-chapter="Modèle 3D · Anatomie interactive">
+      <div class="container">
+        <div class="section-head section-head--split reveal" style="margin-bottom: 18px;">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Modélisation 3D interactive</span>
+            <h2 class="section-title">Explorez chaque composant d'une voiture électrique en 3D</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              Le modèle 3D flotte directement sur la page : faites-le pivoter à 360°, déclenchez la <strong>vue éclatée</strong> ou les <strong>rayons X</strong>, et cliquez sur n'importe quel composant pour le <strong>séparer et le faire tourner individuellement</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scène 3D plein cadre sans fenêtre ni bordure -->
+      <div class="ev3d-studio reveal" id="ev3d-studio">
+        <div class="ev3d-viewport">
+          <div class="ev3d-canvas-wrap" id="ev3d-canvas-wrap" aria-label="Modèle 3D interactif d'une voiture électrique"></div>
+
+          <!-- Barre flottante d'animations en verre dépoli -->
+          <div class="ev3d-toolbar">
+            <div class="ev3d-toolbar__group">
+              <button type="button" class="btn btn--glass btn--sm" id="ev3d-btn-explode" aria-pressed="false">Vue éclatée</button>
+              <button type="button" class="btn btn--glass btn--sm" id="ev3d-btn-xray" aria-pressed="false">Rayons X</button>
+              <button type="button" class="btn btn--glass btn--sm" id="ev3d-btn-mariage" aria-pressed="false">Anim. « Mariage »</button>
+              <button type="button" class="btn btn--glass btn--sm is-active" id="ev3d-btn-autorotate" aria-pressed="true">Rotation 360°</button>
+              <button type="button" class="btn btn--glass btn--sm is-active" id="ev3d-btn-flow" aria-pressed="true">Flux HT</button>
+            </div>
+            <div class="ev3d-toolbar__group">
+              <button type="button" class="btn btn--glass btn--sm" id="ev3d-btn-toggle-panel" aria-pressed="true">Masquer pièces</button>
+              <button type="button" class="btn btn--glass btn--sm" id="ev3d-btn-reset">Réinitialiser</button>
+              <button type="button" class="btn btn--primary btn--sm" id="ev3d-btn-fullscreen">Plein écran ⤢</button>
+            </div>
+          </div>
+
+          <!-- Préréglages caméra & zoom flottants -->
+          <div class="ev3d-cam-bar" role="group" aria-label="Angles de caméra et zoom">
+            <button type="button" class="ev3d-cam-btn" data-ev3d-cam="hero">3/4 Avant</button>
+            <button type="button" class="ev3d-cam-btn" data-ev3d-cam="side">Profil</button>
+            <button type="button" class="ev3d-cam-btn" data-ev3d-cam="under">Vue Batterie</button>
+            <button type="button" class="ev3d-cam-btn" data-ev3d-cam="top">Dessus</button>
+            <button type="button" class="ev3d-cam-btn" data-ev3d-cam="rear">Arrière</button>
+            <span class="ev3d-cam-sep" aria-hidden="true"></span>
+            <button type="button" class="ev3d-cam-btn" data-ev3d-zoom="-1" aria-label="Zoomer">＋</button>
+            <button type="button" class="ev3d-cam-btn" data-ev3d-zoom="1" aria-label="Dézoomer">－</button>
+          </div>
+
+          <!-- Panneau flottant verre dépoli (escamotable) -->
+          <aside class="ev3d-sidebar" aria-label="Contrôle des 11 composants 3D">
+            <div class="ev3d-global-explode">
+              <div class="ev3d-slider-row">
+                <label for="ev3d-explode-slider">Éclatement global du véhicule</label>
+                <strong class="tabular" id="ev3d-explode-pct">0 %</strong>
+              </div>
+              <input id="ev3d-explode-slider" class="ev3d-range" type="range" min="0" max="100" value="0" />
+            </div>
+
+            <div class="ev3d-comp-section">
+              <p class="ev3d-sidebar__kicker">11 composants sélectionnables</p>
+              <div class="ev3d-comp-list" id="ev3d-comp-list"></div>
+            </div>
+
+            <div class="ev3d-inspector" id="ev3d-inspector" aria-live="polite"></div>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -908,6 +983,7 @@
        ===================================================================== -->
   <nav class="chapter-dock" aria-label="Navigation rapide entre les étapes">
     <div class="chapter-dock__list" id="chapter-dock-list">
+      <a href="#anatomie-3d" class="dock-link" data-section="anatomie-3d">3D</a>
       <a href="#dette-carbone" class="dock-link" data-section="dette-carbone">Dette CO₂</a>
       <a href="#etape-1" class="dock-link" data-section="etape-1">1 · Mines</a>
       <a href="#etape-2" class="dock-link" data-section="etape-2">2 · Raffinage</a>
@@ -962,7 +1038,9 @@
     </div>
   </div>
 
+  <script defer src="vendor/three.min.js"></script>
   <script defer src="data.js"></script>
   <script defer src="app.js"></script>
+  <script defer src="ev3d.js"></script>
 </body>
 </html>
