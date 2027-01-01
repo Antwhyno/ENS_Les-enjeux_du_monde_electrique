@@ -1328,8 +1328,23 @@
     if (btnDossier) {
       btnDossier.addEventListener("click", () => {
         const key = btnDossier.dataset.openDossierInline;
-        const trigger = document.querySelector(`[data-open-dossier="${key}"]`);
-        if (trigger) trigger.click();
+        const mapToSlide = {
+          "extraction-metaux": "#slide-05",
+          "raffinage-chimie": "#slide-06",
+          "gigafactory-dryroom": "#slide-07",
+          "moteur-electronique": "#slide-08",
+          "ateliers-usine": "#slide-09",
+          "logistique-social": "#slide-10",
+          "dette-carbone": "#slide-12"
+        };
+        const modal = document.getElementById("ev3d-modal");
+        if (modal) {
+          modal.classList.remove("is-open");
+          modal.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("modal-open");
+        }
+        const target = document.querySelector(mapToSlide[key] || "#slide-11");
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     }
   }
@@ -1475,8 +1490,8 @@
      Dimensionnement adaptatif (ResizeObserver)
      ------------------------------------------------------------------------ */
   function resizeRenderer() {
-    const w = Math.max(300, rootMount.clientWidth);
-    const h = Math.max(320, rootMount.clientHeight);
+    const w = Math.max(300, rootMount.clientWidth || window.innerWidth);
+    const h = Math.max(320, rootMount.clientHeight || window.innerHeight);
     camera.aspect = w / h;
     const panelVisible =
       window.innerWidth >= 980 &&
@@ -1491,6 +1506,10 @@
     camera.updateProjectionMatrix();
     renderer.setSize(w, h, false);
   }
+  window.addEventListener("ev3d:opened", () => {
+    window.requestAnimationFrame(resizeRenderer);
+    window.setTimeout(resizeRenderer, 180);
+  });
   resizeRenderer();
   if ("ResizeObserver" in window) {
     let resizeRaf = 0;
