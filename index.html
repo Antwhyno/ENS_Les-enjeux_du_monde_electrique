@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La fabrication d'une voiture électrique — Les enjeux du monde électrique</title>
+  <meta name="description" content="Enquête visuelle étape par étape sur la fabrication d'une voiture électrique : le mythe du zéro émission masque-t-il une impasse environnementale et sociale ?" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       BARRE SUPÉRIEURE FLOTTANTE (VERRE DÉPOLI + PROGRESSION)
+       ===================================================================== -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar__inner">
+      <a href="#top" class="topbar__brand" aria-label="Retour en haut">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Les enjeux du monde électrique</span>
+      </a>
+
+      <div class="topbar__status" aria-live="polite">
+        <span id="current-chapter-label">Problématique · Production d'un véhicule électrique</span>
+      </div>
+
+      <div class="topbar__actions">
+        <button type="button" class="btn btn--glass btn--sm" data-open-gallery="0">
+          22&nbsp;photos
+        </button>
+        <button type="button" class="btn btn--primary btn--sm" data-open-dossier="dette-carbone">
+          Fiches
+        </button>
+      </div>
+    </div>
+    <div class="progress-rail" aria-hidden="true">
+      <div class="progress-rail__fill" id="scroll-progress"></div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================================================================
+         HERO — PROBLÉMATIQUE & DEUX CHAÎNES PARALLÈLES
+         =================================================================== -->
+    <section class="hero" id="introduction" data-theme="dark" data-chapter="Problématique · La dette écologique">
+      <div class="hero__backdrop" aria-hidden="true">
+        <img src="img_production/usine%20batt.jpg" alt="" class="hero__bg-img" />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            Partie · De la mine à l'usine
+          </span>
+          <h1 class="hero__title">
+            Le mythe du <span class="hero__title-accent">« zéro émission »</span> masque-t-il une impasse environnementale et sociale ?
+          </h1>
+          <p class="hero__lead">
+            Avant même son premier kilomètre, la fabrication d'une voiture électrique concentre l'essentiel de sa <strong>« dette écologique »</strong> et de ses tensions humaines : deux chaînes industrielles parallèles — carrosserie classique et filière minière, chimique et électronique — parcourent toute la planète.
+          </p>
+          <div class="hero__cta-row">
+            <a href="#dette-carbone" class="btn btn--primary">
+              Explorer les 6 étapes <span class="btn__arrow" aria-hidden="true">↓</span>
+            </a>
+            <button type="button" class="btn btn--glass" data-open-dossier="dette-carbone">
+              Lire la fiche d'introduction <span class="btn__arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero__card" aria-label="Chiffres clés de fabrication">
+          <div class="hero__card-inner">
+            <p class="hero__card-title">L'empreinte avant le 1er kilomètre</p>
+            <div class="kpi-grid">
+              <div class="kpi-tile">
+                <div class="kpi-value kpi-value--amber">5 à 20 t</div>
+                <div class="kpi-label">CO₂e générées à la fabrication selon le gabarit</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-value kpi-value--blue">30–50 %</div>
+                <div class="kpi-label">Part de la batterie seule dans ce bilan</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-value kpi-value--red">394 kg</div>
+                <div class="kpi-label">Matériaux stratégiques par véhicule (WWF)</div>
+              </div>
+              <div class="kpi-tile">
+                <div class="kpi-value kpi-value--green">3 200 L</div>
+                <div class="kpi-label">Équivalent essence pour une batterie 100 kWh</div>
+              </div>
+            </div>
+
+            <div class="hero__chains">
+              <div class="chain-row">
+                <span class="chain-tag">Chaîne 1</span>
+                <span>Châssis et carrosserie renforcés (acier & aluminium)</span>
+              </div>
+              <div class="chain-row">
+                <span class="chain-tag chain-tag--alt">Chaîne 2</span>
+                <span>Filière minière, chimique et électronique (batterie & moteur)</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         INTRO GRAPHIQUE — LA DETTE ÉCOLOGIQUE DE FABRICATION
+         =================================================================== -->
+    <section class="band band--light" id="dette-carbone" data-theme="light" data-chapter="Intro · Dette carbone de fabrication">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Bilan de sortie d'usine</span>
+            <h2 class="section-title">Une dette carbone initiale jusqu'à quatre fois supérieure</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              Produire une compacte thermique émet moins de <strong>5 tonnes de CO₂e</strong>. À l'inverse, plus la batterie d'un véhicule électrique est grande, plus son passif carbone de fabrication s'alourdit — mais le lieu de production change la donne.
+            </p>
+            <div class="section-actions">
+              <button type="button" class="btn btn--subtle btn--sm" data-open-dossier="dette-carbone">
+                Approfondir la dette écologique <span class="btn__arrow">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="surface-card reveal">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title">Émissions de fabrication par gabarit (tonnes de CO₂e)</h3>
+              <p class="chart-sub">Cliquez sur une barre ou simulez la relocalisation des cellules en France (−15 % à −25 % sur la batterie).</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Lieu de production des cellules">
+              <button type="button" class="segmented__btn is-active" data-carbon-mode="asia" aria-pressed="true">
+                Cellules produites en Asie
+              </button>
+              <button type="button" class="segmented__btn" data-carbon-mode="france" aria-pressed="false">
+                Relocalisées en France (37 g/kWh)
+              </button>
+            </div>
+          </div>
+
+          <div class="bar-chart" id="carbon-chart"></div>
+
+          <div class="chart-legend">
+            <span class="legend-item">
+              <span class="legend-swatch" style="background:#64748B;"></span>
+              Châssis, carrosserie & équipements VE
+            </span>
+            <span class="legend-item">
+              <span class="legend-swatch" style="background:linear-gradient(90deg,#0071E3,#FF9F0A);"></span>
+              Batterie (30 % à 50 % de l'empreinte de fabrication)
+            </span>
+            <span class="legend-item">
+              <span class="legend-swatch" style="background:#9A9AA0;"></span>
+              Référence compacte thermique (&lt; 5 t CO₂e)
+            </span>
+          </div>
+
+          <div class="chart-callout" id="carbon-callout">
+            Sélectionnez un modèle pour afficher son détail issu de l'étude.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ÉTAPE 1 — EXTRACTION DES MATIÈRES PREMIÈRES (MINES ET SALARS)
+         =================================================================== -->
+    <section class="band band--dark" id="etape-1" data-theme="dark" data-chapter="Étape 1 · Extraction minière">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Étape 1 sur 6</span>
+            <h2 class="section-title">Extraction des matières premières : mines et salars</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              Un véhicule électrique mobilise nettement plus de métaux qu'un modèle thermique : <strong>394 kg de matériaux stratégiques</strong> selon le WWF France, extraits dans quelques régions ultra-concentrées au prix de forts dégâts écologiques et humains.
+            </p>
+            <div class="section-actions">
+              <button type="button" class="btn btn--primary btn--sm" data-open-dossier="extraction-metaux">
+                Ouvrir le dossier complet Étape 1 <span class="btn__arrow">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphique 2 : 394 kg de matériaux stratégiques -->
+        <div class="surface-card reveal" style="margin-bottom: 22px;">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title">Anatomie des 394 kg de matériaux stratégiques (WWF France)</h3>
+              <p class="chart-sub">S'y ajoutent terres rares (néodyme) pour certains moteurs et tantale pour l'électronique. Cliquez sur un métal pour l'explorer.</p>
+            </div>
+            <span class="chip chip--blue tabular">Total : 394 kg / véhicule</span>
+          </div>
+
+          <div class="materials-stack" id="materials-stack" role="list" aria-label="Répartition proportionnelle des 394 kg de métaux"></div>
+          <div class="materials-list" id="materials-pills"></div>
+          <div class="mat-inspector" id="material-inspector" aria-live="polite"></div>
+        </div>
+
+        <!-- Graphique 3 : Carte mondiale interactive -->
+        <div class="surface-card reveal" style="margin-bottom: 22px;">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title">Une géographie extractive hyper-concentrée</h3>
+              <p class="chart-sub">Cliquez sur un point chaud de la carte pour inspecter les flux, pollutions et tensions sociales locales.</p>
+            </div>
+            <span class="chip chip--amber">Chaîne intercontinentale</span>
+          </div>
+
+          <div class="world-panel">
+            <div>
+              <div class="world-svg-wrap">
+                <svg class="world-svg" viewBox="0 0 960 440" role="img" aria-label="Carte schématique des zones d'extraction et de fabrication des véhicules électriques">
+                  <!-- Silhouettes stylisées minimalistes des continents -->
+                  <g fill="rgba(255,255,255,0.065)" stroke="rgba(255,255,255,0.12)" stroke-width="1">
+                    <!-- Amérique du Nord -->
+                    <path d="M90,72 L225,58 L272,95 L235,155 L190,178 L166,205 L142,175 L108,136 Z" />
+                    <!-- Amérique du Sud -->
+                    <path d="M214,220 L278,224 L318,268 L286,348 L250,395 L234,344 L222,276 Z" />
+                    <!-- Europe -->
+                    <path d="M438,76 L532,68 L552,115 L522,150 L452,152 L434,120 Z" />
+                    <!-- Afrique -->
+                    <path d="M448,168 L546,166 L590,224 L564,316 L516,356 L486,304 L468,242 L436,208 Z" />
+                    <!-- Asie -->
+                    <path d="M542,74 L795,70 L842,126 L802,196 L732,222 L666,210 L618,226 L566,174 Z" />
+                    <!-- Indonésie / Archipel -->
+                    <path d="M726,246 L798,244 L810,264 L734,266 Z" />
+                    <!-- Australie -->
+                    <path d="M768,296 L856,292 L878,342 L836,374 L772,354 Z" />
+                  </g>
+
+                  <!-- Routes maritimes / logistiques -->
+                  <path class="world-route" d="M258,312 Q510,360 742,170" />
+                  <path class="world-route" d="M528,266 Q650,248 742,170" />
+                  <path class="world-route" d="M770,256 Q764,212 742,170" />
+                  <path class="world-route" d="M822,326 Q790,240 742,170" />
+                  <path class="world-route" d="M742,170 Q625,118 486,132" style="stroke:rgba(255,159,10,0.58);" />
+
+                  <!-- Points interactifs injectés par app.js -->
+                  <g id="world-pins-layer"></g>
+                </svg>
+              </div>
+              <div class="region-tabs" id="world-region-tabs"></div>
+            </div>
+
+            <div class="world-detail" id="world-detail" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- 3 cartes de synthèse Énergie / Pollution / Social -->
+        <div class="bento-3 reveal">
+          <article class="surface-card">
+            <span class="chip chip--amber">Énergie nécessaire</span>
+            <h3 class="card-title">Diesel lourd et centrales à charbon</h3>
+            <p class="card-text">
+              Engins miniers au diesel, concassage de roches massives et pompage industriel. En Indonésie, le traitement du nickel s'appuie directement sur de <strong>nouvelles centrales à charbon</strong> bâties près des mines.
+            </p>
+          </article>
+
+          <article class="surface-card">
+            <span class="chip chip--danger">Pollutions locales</span>
+            <h3 class="card-title">Eau, forêts et sols contaminés</h3>
+            <ul class="card-list">
+              <li><strong>Atacama (Chili) :</strong> assèchement des zones humides et affaissement du salar observé par satellite.</li>
+              <li><strong>Indonésie :</strong> ≥ 75 000 ha rasés ; résidus chargés en métaux lourds et chrome cancérigène.</li>
+              <li><strong>Chine :</strong> acides et boues résiduelles liées aux terres rares.</li>
+            </ul>
+          </article>
+
+          <article class="surface-card">
+            <span class="chip chip--danger">Impact social</span>
+            <h3 class="card-title">Droits humains et sécurité</h3>
+            <ul class="card-list">
+              <li><strong>RDC (Kolwezi) :</strong> travail d'enfants documenté dans les mines artisanales de cobalt ; l'industrie réduit le cobalt (NMC 811 à 10 %, LFP à 0 %).</li>
+              <li><strong>Morowali (Indonésie) :</strong> glissements de boues toxiques mortels (mars 2025 &amp; fév. 2026) et maladies chroniques.</li>
+              <li><strong>Peuples autochtones :</strong> expropriations en Indonésie, eau menacée chez les Colla au Chili.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Galerie photo horizontale Étape 1 (8 photos réelles) -->
+        <div class="photo-strip reveal" aria-label="Galerie photographique de l'extraction minière">
+          <button type="button" class="photo-card" data-open-gallery="0">
+            <div class="photo-card__media">
+              <img src="img_production/lithium.jpg" alt="Mine de lithium en roche dure à ciel ouvert" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Mine de lithium en roche dure</h4>
+              <p class="photo-card__caption">Concassage massif et carrières géantes (modèle australien).</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="1">
+            <div class="photo-card__media">
+              <img src="img_web/atacama-esa.jpg" alt="Vue satellite ESA du Salar d'Atacama au Chili" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Salar d'Atacama (Chili)</h4>
+              <p class="photo-card__caption">Bassins d'évaporation de saumures de lithium vus par satellite.</p>
+              <div class="photo-card__credit">Crédit : ESA / Wikimedia Commons</div>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="3">
+            <div class="photo-card__media">
+              <img src="img_web/morowali-indonesia.jpg" alt="Complexe industriel de Morowali en Indonésie" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Complexe de Morowali (Indonésie)</h4>
+              <p class="photo-card__caption">Filière nickel adossée au charbon face à la forêt tropicale.</p>
+              <div class="photo-card__credit">Crédit : PUPR Indonésie / Domaine public</div>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="4">
+            <div class="photo-card__media">
+              <img src="img_production/cobalt-mine.jpg" alt="Mine artisanale de cobalt en RDC" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Site artisanal de cobalt (RDC)</h4>
+              <p class="photo-card__caption">Port de charges lourdes dans les bassins miniers congolais.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="6">
+            <div class="photo-card__media">
+              <img src="img_production/congocobalt.jpg" alt="Jeunes mineurs dans une fosse de cobalt en RDC" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Travail des enfants à Kolwezi</h4>
+              <p class="photo-card__caption">Risques d'ensevelissement sur remblais artisanaux instables.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="5">
+            <div class="photo-card__media">
+              <img src="img_production/cobalt.webp" alt="Creuseurs dans une tranchée de cobalt" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Extraction manuelle du minerai</h4>
+              <p class="photo-card__caption">Conditions précaires sans équipements de protection industrielle.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="2">
+            <div class="photo-card__media">
+              <img src="img_production/Emili-Lithium-Allier-France-Mine.avif" alt="Engins miniers diesel en carrière" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Engins lourds &amp; excavation</h4>
+              <p class="photo-card__caption">Forte consommation de diesel dès l'extraction de la roche.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="7">
+            <div class="photo-card__media">
+              <img src="img_production/Miners-working-at-the-D4-Gakombe-coltan-mine.jpeg" alt="Mine artisanale de coltan et tantale" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Minerais pour l'électronique</h4>
+              <p class="photo-card__caption">Tantale et métaux critiques utilisés dans les composants.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ÉTAPE 2 — RAFFINAGE ET FABRICATION DES MATÉRIAUX ACTIFS
+         =================================================================== -->
+    <section class="band band--light" id="etape-2" data-theme="light" data-chapter="Étape 2 · Raffinage chimique">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Étape 2 sur 6</span>
+            <h2 class="section-title">Raffinage chimique : le poste carbone le plus lourd</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              Inutilisables à l'état brut, les minerais sont purifiés chimiquement <strong>au micron près</strong> pour devenir des matériaux actifs. Selon l'<strong>ADEME</strong>, ils constituent les principaux responsables de l'empreinte carbone d'une batterie.
+            </p>
+            <div class="section-actions">
+              <button type="button" class="btn btn--subtle btn--sm" data-open-dossier="raffinage-chimie">
+                Ouvrir le dossier Raffinage <span class="btn__arrow">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-asym reveal">
+          <div style="display:grid; gap:18px;">
+            <article class="surface-card">
+              <span class="chip chip--blue">Composants produits</span>
+              <h3 class="card-title">De la roche aux matériaux actifs de haute pureté</h3>
+              <ul class="card-list">
+                <li><strong>Cathodes :</strong> poudres chimiques ultra-pures (NMC ou LFP).</li>
+                <li><strong>Anodes :</strong> graphite naturel purifié ou graphite synthétique.</li>
+                <li><strong>Électrolytes &amp; structure :</strong> électrolytes liquides, feuilles de cuivre/aluminium et lingots d'acier et d'aluminium pour la caisse.</li>
+              </ul>
+            </article>
+
+            <div class="bento-2">
+              <article class="surface-card">
+                <span class="chip chip--amber">Énergie &amp; Carbone</span>
+                <h3 class="card-title">Haute température sur réseau carboné</h3>
+                <p class="card-text">
+                  Fusion de l'aluminium, raffinage du nickel et graphite synthétique exigent d'énormes volumes d'électricité — majoritairement produits en Asie (surtout en Chine) avec une électricité encore très carbonée.
+                </p>
+              </article>
+
+              <article class="surface-card">
+                <span class="chip chip--danger">Pollutions &amp; Dépendance</span>
+                <h3 class="card-title">Boues toxiques et asymétrie géopolitique</h3>
+                <p class="card-text">
+                  Fortes émissions de CO₂, rejets atmosphériques, boues chimiques toxiques et déchets dangereux à stocker. L'Europe dépend massivement de l'Asie, où les travailleurs sont exposés aux poussières métalliques et substances chimiques.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div style="display:grid; gap:16px;">
+            <button type="button" class="photo-card" data-open-gallery="8">
+              <div class="photo-card__media">
+                <img src="img_production/Rafinerie.jpg" alt="Raffinerie chimique industrielle avec bassins" class="photo-card__img" loading="lazy" />
+                <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+              </div>
+              <div class="photo-card__meta">
+                <h4 class="photo-card__title">Unité de raffinage chimique et bassins</h4>
+                <p class="photo-card__caption">Purification industrielle au micron près des minerais métalliques.</p>
+              </div>
+            </button>
+
+            <button type="button" class="photo-card" data-open-gallery="9">
+              <div class="photo-card__media">
+                <img src="img_production/ecrp-system-keinci-sumatra-indonesia-448.jpg.webp" alt="Tours industrielles de traitement chimique en Indonésie" class="photo-card__img" loading="lazy" />
+                <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+              </div>
+              <div class="photo-card__meta">
+                <h4 class="photo-card__title">Traitement chimique haute température (Indonésie)</h4>
+                <p class="photo-card__caption">Rejets industriels, consommation énergétique massive et déchets dangereux.</p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ÉTAPE 3 — GIGAFACTORIES : CELLULES ET PACK BATTERIE
+         =================================================================== -->
+    <section class="band band--dark" id="etape-3" data-theme="dark" data-chapter="Étape 3 · Gigafactories">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Étape 3 sur 6</span>
+            <h2 class="section-title">Gigafactories : 6 opérations sous atmosphère extrême</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              Dans des usines géantes de <strong>200 000 à 500 000 m²</strong>, les matériaux actifs deviennent des milliers de cellules assemblées en modules puis en pack complet — au prix d'une énergie colossale.
+            </p>
+            <div class="section-actions">
+              <button type="button" class="btn btn--primary btn--sm" data-open-dossier="gigafactory-dryroom">
+                Ouvrir la fiche Dry Rooms &amp; NMP <span class="btn__arrow">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Explorateur interactif des 6 étapes de Gigafactory -->
+        <div class="stepper-layout reveal" style="margin-bottom:24px;">
+          <div class="stepper-list" id="giga-step-list" role="tablist" aria-label="Les 6 opérations en Gigafactory"></div>
+          <div class="stepper-stage" id="giga-step-stage" aria-live="polite"></div>
+        </div>
+
+        <!-- Graphique 4 : Bilan énergétique Dry Room + Comparateur Chimies -->
+        <div class="bento-2 reveal" style="margin-bottom:24px;">
+          <article class="surface-card">
+            <span class="chip chip--amber">Énergie &amp; Dry Rooms</span>
+            <h3 class="card-title">Pourquoi une batterie de 100 kWh ≈ 3 200 L d'essence</h3>
+            <p class="card-text">
+              Au contact de l'eau, le lithium produit de l'<strong>acide fluorhydrique</strong>. Les ateliers sont donc maintenus en <strong>salles sèches (&lt; 1 % d'humidité, point de rosée −40 °C à −60 °C)</strong>.
+            </p>
+            <div class="energy-meter">
+              <div>
+                <div class="gauge-row__head" style="color:var(--ink-dark-2);">
+                  <span>Part de la déshumidification &amp; filtration</span>
+                  <strong class="tabular" style="color:#FF9F0A;">20 % à 30 % de l'usine</strong>
+                </div>
+                <div class="meter-bar">
+                  <div class="meter-bar__fill" style="width:28%; background:linear-gradient(90deg,#FF9F0A,#FF453A);"></div>
+                </div>
+              </div>
+              <div>
+                <div class="gauge-row__head" style="color:var(--ink-dark-2);">
+                  <span>Gain carbone si cellules produites en France (~37 g CO₂/kWh)</span>
+                  <strong class="tabular" style="color:#30D158;">−15 % à −25 % vs Asie</strong>
+                </div>
+                <div class="meter-bar">
+                  <div class="meter-bar__fill" style="width:25%; background:linear-gradient(90deg,#30D158,#2997FF);"></div>
+                </div>
+              </div>
+            </div>
+            <div class="alert-banner alert-banner--positive">
+              <strong>Impact social en Europe :</strong> création d'emplois industriels qualifiés (opérateurs salle sèche, techniciens électrochimie, automaticiens), mais travail soumis à une atmosphère anhydre stricte et à une cadence élevée.
+            </div>
+          </article>
+
+          <article class="surface-card">
+            <div class="chart-header" style="margin-bottom:14px;">
+              <div>
+                <span class="chip chip--blue">Évolution des chimies</span>
+                <h3 class="card-title" style="margin-top:8px;">Réduire ou supprimer le cobalt</h3>
+              </div>
+            </div>
+            <div class="segmented" id="chemistry-tabs" role="group" aria-label="Choisir une chimie de batterie"></div>
+            <div id="chemistry-panel" style="margin-top:16px;" aria-live="polite"></div>
+          </article>
+        </div>
+
+        <!-- Galerie photo Étape 3 (4 photos) -->
+        <div class="bento-2 reveal">
+          <button type="button" class="photo-card" data-open-gallery="13">
+            <div class="photo-card__media">
+              <img src="img_production/images.jpeg" alt="Ligne d'assemblage d'un pack batterie avec opérateur et robots" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Assemblage d'un pack batterie rigide</h4>
+              <p class="photo-card__caption">Opérateurs et bras robotisés intègrent des milliers de cellules avant de connecter haute tension, refroidissement et BMS.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="11">
+            <div class="photo-card__media">
+              <img src="img_production/usine%20batt.jpg" alt="Salle sèche Dry Room Saft de fabrication de batteries" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Intérieur d'une salle sèche (Dry Room)</h4>
+              <p class="photo-card__caption">Atmosphère anhydre (&lt; 1 % d'humidité) indispensable à la manipulation du lithium.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="12">
+            <div class="photo-card__media">
+              <img src="img_production/usine_batt%C3%A9.avif" alt="Machine d'enduction et calandrage d'électrodes en salle propre" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Enduction, séchage &amp; calandrage</h4>
+              <p class="photo-card__caption">Captation en circuit fermé du solvant toxique NMP et maîtrise des taux de rebuts.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="10">
+            <div class="photo-card__media">
+              <img src="img_production/gigafactory-a.webp" alt="Vue aérienne d'une Gigafactory" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">L'échelle d'une Gigafactory</h4>
+              <p class="photo-card__caption">Des complexes industriels de 200 000 à 500 000 m² dédiés aux batteries.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ÉTAPE 4 — MOTEUR, ÉLECTRONIQUE ET ÉQUIPEMENTS
+         =================================================================== -->
+    <section class="band band--light" id="etape-4" data-theme="light" data-chapter="Étape 4 · Moteur & Électronique">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Étape 4 sur 6</span>
+            <h2 class="section-title">Moteur électrique, semi-conducteurs et sous-traitance</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              En parallèle de la batterie, les équipementiers de rang 1 produisent un moteur mécaniquement plus simple, mais compensé par une <strong>électronique de puissance complexe</strong> et des structures renforcées.
+            </p>
+            <div class="section-actions">
+              <button type="button" class="btn btn--subtle btn--sm" data-open-dossier="moteur-electronique">
+                Approfondir l'Étape 4 <span class="btn__arrow">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-2 reveal" style="margin-bottom:20px;">
+          <button type="button" class="photo-card" data-open-gallery="14">
+            <div class="photo-card__media">
+              <img src="img_web/electric-motor-stator.jpg" alt="Stator bobiné en cuivre et rotor d'un moteur électrique" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Moteur électrique : cuivre &amp; aimants</h4>
+              <p class="photo-card__caption">Sans boîte de vitesses complexe ni pot d'échappement. Aimants aux terres rares (néodyme, dysprosium) ou rotor bobiné sans terres rares.</p>
+              <div class="photo-card__credit">Crédit : Zureks / Wikimedia Commons (CC BY-SA 3.0)</div>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="15">
+            <div class="photo-card__media">
+              <img src="img_web/silicon-wafer.jpg" alt="Wafer de silicium pour semi-conducteurs et électronique de puissance" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Électronique de puissance &amp; puces</h4>
+              <p class="photo-card__caption">Onduleur, chargeur embarqué, convertisseur et BMS : silicium, tantale, eau ultra-pure, électricité et gaz fluorés.</p>
+              <div class="photo-card__credit">Crédit : DrHughManning / Wikimedia Commons (CC BY-SA 4.0)</div>
+            </div>
+          </button>
+        </div>
+
+        <div class="bento-3 reveal">
+          <article class="surface-card">
+            <span class="chip chip--blue">Composants &amp; Ressources</span>
+            <h3 class="card-title">Moins de mécanique, plus d'électronique</h3>
+            <p class="card-text">
+              Cuivre pour les bobinages, silicium et <strong>tantale</strong> (condensateurs du BMS), sièges, vitrages, plastiques et aimants permanents sur une partie des moteurs (évitables via le rotor bobiné).
+            </p>
+          </article>
+
+          <article class="surface-card">
+            <span class="chip chip--amber">Énergie &amp; Poids</span>
+            <h3 class="card-title">Puces gourmandes et surpoids structurel</h3>
+            <p class="card-text">
+              Les semi-conducteurs consomment beaucoup d'<strong>eau ultra-pure</strong>, d'électricité et de <strong>gaz fluorés</strong>. La masse élevée des VE impose aussi des <strong>pneus renforcés</strong> (pétrochimie) et des châssis en aluminium renforcé.
+            </p>
+          </article>
+
+          <article class="surface-card">
+            <span class="chip chip--danger">Impact social</span>
+            <h3 class="card-title">Pression sur deux filières à la fois</h3>
+            <p class="card-text">
+              Forte pression sur la sous-traitance électronique (souvent asiatique), tandis que les fournisseurs européens du thermique (fonderies, boîtes, injection, échappement) perdent leurs débouchés historiques.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ÉTAPE 5 — ASSEMBLAGE FINAL EN USINE AUTOMOBILE (4 ATELIERS)
+         =================================================================== -->
+    <section class="band band--light" id="etape-5" data-theme="light" data-chapter="Étape 5 · Assemblage final" style="padding-top: 24px;">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Étape 5 sur 6</span>
+            <h2 class="section-title">Assemblage final : 4 ateliers entre robots et cadence humaine</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              La caisse et les sous-ensembles convergent vers l'usine automobile. De l'emboutissage au « mariage » final, chaque atelier présente ses propres pollutions et risques professionnels.
+            </p>
+            <div class="section-actions">
+              <button type="button" class="btn btn--subtle btn--sm" data-open-dossier="ateliers-usine">
+                Voir la fiche complète des 4 ateliers <span class="btn__arrow">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphique 5 : Sélecteur interactif des 4 ateliers -->
+        <div class="surface-card reveal">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title">Explorer les 4 grands ateliers de fabrication</h3>
+              <p class="chart-sub">Comparez le niveau de robotisation, la demande énergétique et les risques humains par atelier.</p>
+            </div>
+            <div class="segmented" id="workshop-tabs" role="tablist" aria-label="Choisir un atelier d'assemblage"></div>
+          </div>
+
+          <div class="workshop-grid" id="workshop-panel" aria-live="polite"></div>
+        </div>
+
+        <!-- 3 photos réelles des ateliers -->
+        <div class="bento-3 reveal" style="margin-top:20px;">
+          <button type="button" class="photo-card" data-open-gallery="16">
+            <div class="photo-card__media">
+              <img src="img_production/tesla-gigafactory-texas.jpg" alt="Atelier de ferrage robotisé avec bras KUKA" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Ferrage (&gt; 90 % robotisé)</h4>
+              <p class="photo-card__caption">Soudure de la coque : fumées métalliques, 25–40 °C, brûlures et UV.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="17">
+            <div class="photo-card__media">
+              <img src="img_production/construction-model-scaled.jpg" alt="Caisses peintes sur ligne automatisée" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Sortie d'atelier peinture</h4>
+              <p class="photo-card__caption">Cataphorèse, fours 60–180 °C, COV, isocyanates et eau traitée sur site.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="18">
+            <div class="photo-card__media">
+              <img src="img_production/tesla_assembly.jpg" alt="Opérateurs effectuant le mariage caisse et batterie" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Montage final : le « mariage »</h4>
+              <p class="photo-card__caption">Étape la plus humaine : 1 voiture / 60 s et exposition aux TMS.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ÉTAPE 6 — LOGISTIQUE MONDIALE & BOULEVERSEMENT SOCIAL
+         =================================================================== -->
+    <section class="band band--dark" id="etape-6" data-theme="dark" data-chapter="Étape 6 · Logistique & Emploi">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Étape 6 sur 6</span>
+            <h2 class="section-title">Logistique mondiale et choc socio-économique</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              Avant le premier kilomètre du conducteur, les composants ont déjà parcouru <strong>des dizaines de milliers de kilomètres</strong> par porte-conteneurs au fioul lourd et camions, tandis que la filière européenne se transforme brutalement.
+            </p>
+            <div class="section-actions">
+              <button type="button" class="btn btn--primary btn--sm" data-open-dossier="logistique-social">
+                Ouvrir le dossier Géopolitique &amp; UE <span class="btn__arrow">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphique 6 : Bilan industriel & concurrentiel -->
+        <div class="bento-3 reveal" style="margin-bottom:22px;">
+          <article class="surface-card">
+            <span class="chip chip--danger">Emploi en France</span>
+            <div class="kpi-value kpi-value--red" style="margin-top:12px;">350 000 – 400 000</div>
+            <h3 class="card-title">Emplois directs en pleine mutation</h3>
+            <p class="card-text">
+              Moins de pièces mécaniques qu'en thermique : fermetures et restructurations chez les équipementiers historiques, et bascule vers l'électrochimie, la mécatronique, la thermique batterie et le logiciel embarqué.
+            </p>
+          </article>
+
+          <article class="surface-card">
+            <span class="chip chip--amber">Concurrence chinoise</span>
+            <div class="kpi-value kpi-value--amber" style="margin-top:12px;">~66 % · −30 %</div>
+            <h3 class="card-title">Près des 2/3 des VE à prix 30 % inférieurs</h3>
+            <p class="card-text">
+              L'avance industrielle chinoise sur toute la chaîne de valeur fragilise directement les constructeurs européens, accentuant l'urgence de plans massifs de formation et de reconversion.
+            </p>
+            <div class="energy-meter" style="margin-top:12px;">
+              <div class="gauge-row__head" style="color:var(--ink-dark-2);">
+                <span>Part chinoise dans la production mondiale de VE</span>
+                <strong class="tabular">~66 %</strong>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-bar__fill" style="width:66%; background:linear-gradient(90deg,#FF9F0A,#FF453A);"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="surface-card">
+            <span class="chip chip--positive">Encadrement européen</span>
+            <div class="kpi-value kpi-value--green" style="margin-top:12px;">Passeport batterie</div>
+            <h3 class="card-title">Traçabilité carbone &amp; devoir de vigilance</h3>
+            <p class="card-text">
+              L'Union européenne instaure un <strong>passeport batterie</strong> (origine et bilan carbone) et un <strong>devoir de vigilance</strong> contre le travail forcé et le travail des enfants — échéance toutefois <strong>repoussée de 2 ans</strong> par rapport à août 2025.
+            </p>
+          </article>
+        </div>
+
+        <!-- 3 photos documentaires Étape 6 -->
+        <div class="bento-3 reveal">
+          <button type="button" class="photo-card" data-open-gallery="19">
+            <div class="photo-card__media">
+              <img src="img_web/container-ship.jpg" alt="Porte-conteneurs maritime chargé de fret" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Porte-conteneurs au fioul lourd</h4>
+              <p class="photo-card__caption">Minerais et cellules acheminés sur des dizaines de milliers de km vers l'Europe.</p>
+              <div class="photo-card__credit">Crédit : Muhammad Mahdi Karim / Wikimedia Commons (GFDL 1.2)</div>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="20">
+            <div class="photo-card__media">
+              <img src="img_production/usine-byd-zhenghzou-chine-2025-012.jpg" alt="Vue aérienne de la méga-usine BYD à Zhengzhou en Chine" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Méga-complexe BYD (Zhengzhou, Chine)</h4>
+              <p class="photo-card__caption">Symbole d'une capacité industrielle assurant près des deux tiers des VE mondiaux.</p>
+            </div>
+          </button>
+
+          <button type="button" class="photo-card" data-open-gallery="21">
+            <div class="photo-card__media">
+              <img src="img_production/gyga_tesla%20factiry.jpeg" alt="Giga-usine automobile d'exportation en Asie" class="photo-card__img" loading="lazy" />
+              <span class="photo-card__zoom" aria-hidden="true">⤢</span>
+            </div>
+            <div class="photo-card__meta">
+              <h4 class="photo-card__title">Hubs d'exportation asiatiques</h4>
+              <p class="photo-card__caption">Une intégration verticale qui redessine la compétition industrielle mondiale.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SYNTHÈSE & TRANSITION — L'ANALYSE DU CYCLE DE VIE (ACV)
+         =================================================================== -->
+    <section class="band band--dark" id="acv" data-theme="dark" data-chapter="Synthèse · Analyse du Cycle de Vie" style="background: linear-gradient(180deg, #0A0B0E 0%, #10141C 100%); border-top: 1px solid rgba(255,255,255,0.07);">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Méthode &amp; Transition</span>
+            <h2 class="section-title">Pourquoi seule l'Analyse du Cycle de Vie (ACV) permet de trancher</h2>
+          </div>
+          <div>
+            <p class="section-lead">
+              L'<strong>ACV</strong> est une méthode d'évaluation normalisée et multi-critères qui comptabilise toutes les ressources consommées (matières premières, eau, énergie) et tous les rejets (GES, polluants, déchets) du premier matériau extrait jusqu'à la fin de vie, afin d'<strong>éviter le transfert de pollution</strong>.
+            </p>
+            <div class="section-actions">
+              <button type="button" class="btn btn--primary btn--sm" data-open-dossier="methode-acv">
+                Lire la fiche complète sur l'ACV <span class="btn__arrow">→</span>
+              </button>
+              <button type="button" class="btn btn--glass btn--sm" data-open-gallery="0">
+                Explorer les 22 photos du parcours
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="surface-card reveal">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title">Les 5 phases du cycle de vie — Voiture électrique vs Thermique</h3>
+              <p class="chart-sub">Cliquez sur chaque étape pour situer ce que révèle la production et ce qui restera à comparer dans la suite de l'étude.</p>
+            </div>
+            <span class="chip chip--blue">Approche multi-critères</span>
+          </div>
+
+          <div class="acv-track" id="acv-track" role="tablist" aria-label="Les 5 étapes du cycle de vie"></div>
+          <div class="bento-2" id="acv-detail" aria-live="polite"></div>
+        </div>
+
+        <!-- Constat final issu directement du texte -->
+        <blockquote class="thesis-quote reveal">
+          <p class="thesis-quote__text">
+            « Pour une voiture électrique, sa pollution en matière de CO₂ se transforme en pollution chimique et dans les sols lors de sa production. »
+          </p>
+          <p class="thesis-quote__sub">
+            C'est précisément ce transfert d'impact — entre émissions à l'échappement, extraction minière, raffinage carboné et droits sociaux — qui oblige à évaluer l'ensemble du cycle de vie avant d'affirmer que le véhicule électrique est une solution climatique sans impasse.
+          </p>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       PIED DE PAGE
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:#F5F5F7;">Les enjeux du monde électrique — Partie Production</strong>
+        <p style="margin:6px 0 0; max-width:56ch;">
+          Contenu fidèle au dossier documentaire (données WWF France, ADEME, enquêtes minières et cadre réglementaire UE). Photographies issues du dossier de travail et de Wikimedia Commons (ESA, PUPR Indonésie, Zureks, DrHughManning, Muhammad Mahdi Karim).
+        </p>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:flex-start; gap:8px;">
+        <button type="button" class="btn btn--glass btn--sm" data-open-dossier="dette-carbone">Fiches 1 → 8</button>
+        <a href="#top" class="btn btn--glass btn--sm">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       DOCK FLOTTANT DE NAVIGATION PAR CHAPITRE
+       ===================================================================== -->
+  <nav class="chapter-dock" aria-label="Navigation rapide entre les étapes">
+    <div class="chapter-dock__list" id="chapter-dock-list">
+      <a href="#dette-carbone" class="dock-link" data-section="dette-carbone">Dette CO₂</a>
+      <a href="#etape-1" class="dock-link" data-section="etape-1">1 · Mines</a>
+      <a href="#etape-2" class="dock-link" data-section="etape-2">2 · Raffinage</a>
+      <a href="#etape-3" class="dock-link" data-section="etape-3">3 · Gigafactory</a>
+      <a href="#etape-4" class="dock-link" data-section="etape-4">4 · Moteur</a>
+      <a href="#etape-5" class="dock-link" data-section="etape-5">5 · Usine</a>
+      <a href="#etape-6" class="dock-link" data-section="etape-6">6 · Monde</a>
+      <a href="#acv" class="dock-link" data-section="acv">ACV</a>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       FEUILLE / PAGE D'APPROFONDISSEMENT (MODALE ORIGIN-AWARE)
+       ===================================================================== -->
+  <div class="sheet-backdrop" id="dossier-backdrop" role="dialog" aria-modal="true" aria-labelledby="sheet-title" aria-hidden="true">
+    <div class="sheet-dialog" id="dossier-dialog">
+      <div class="sheet-header">
+        <span class="sheet-kicker" id="sheet-kicker"></span>
+        <button type="button" class="icon-close" id="sheet-close" aria-label="Fermer la fiche">✕</button>
+      </div>
+      <div class="sheet-body" id="sheet-body"></div>
+      <div class="sheet-footer">
+        <button type="button" class="btn btn--glass btn--sm" id="sheet-prev">← Fiche précédente</button>
+        <span class="tabular" id="sheet-counter" style="font-size:12.5px; color:rgba(245,245,247,0.55);"></span>
+        <button type="button" class="btn btn--primary btn--sm" id="sheet-next">Fiche suivante →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       LIGHTBOX PHOTO PLEIN ÉCRAN (APPLE PHOTOS STYLE)
+       ===================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse photo" aria-hidden="true">
+    <div class="lightbox__top">
+      <span class="chip chip--blue" id="lb-stage"></span>
+      <span class="tabular" id="lb-counter" style="font-size:13px; color:rgba(255,255,255,0.68);"></span>
+      <button type="button" class="icon-close" id="lb-close" aria-label="Fermer la photo">✕</button>
+    </div>
+    <div class="lightbox__stage">
+      <img src="" alt="" class="lightbox__img" id="lb-img" />
+    </div>
+    <div class="lightbox__bottom">
+      <div class="lightbox__info">
+        <h4 id="lb-title"></h4>
+        <p id="lb-caption"></p>
+        <p id="lb-source" style="margin-top:4px; font-size:12px; color:rgba(255,255,255,0.45);"></p>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <button type="button" class="btn btn--glass btn--sm" id="lb-prev">← Précédente</button>
+        <button type="button" class="btn btn--glass btn--sm" id="lb-next">Suivante →</button>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
