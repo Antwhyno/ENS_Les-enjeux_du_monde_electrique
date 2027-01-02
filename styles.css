@@ -47,7 +47,10 @@
   --t-med: 260ms;
   --t-spatial: 420ms;
 
-  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --display-weight: 600;
+  --display-tracking: -0.02em;
   --container: 1200px;
   --nav-h: 52px;
 }
@@ -536,10 +539,11 @@ body.modal-open .slide-rail {
 
 .section-title {
   margin: 0;
+  font-family: var(--font-display);
   font-size: clamp(1.7rem, 3.1vw, 2.55rem);
-  font-weight: 700;
+  font-weight: var(--display-weight);
   line-height: 1.09;
-  letter-spacing: -0.028em;
+  letter-spacing: var(--display-tracking);
   color: var(--ink-1);
 }
 
@@ -577,9 +581,10 @@ body.modal-open .slide-rail {
 
 .card-title {
   margin: 8px 0 6px;
+  font-family: var(--font-display);
   font-size: 1.08rem;
-  font-weight: 650;
-  letter-spacing: -0.018em;
+  font-weight: var(--display-weight);
+  letter-spacing: -0.015em;
   line-height: 1.24;
   color: var(--ink-1);
 }
@@ -738,10 +743,11 @@ body.modal-open .slide-rail {
 
 .cover-title {
   margin: 0;
+  font-family: var(--font-display);
   font-size: clamp(2.15rem, 4.9vw, 4.0rem);
-  font-weight: 700;
+  font-weight: var(--display-weight);
   line-height: 1.05;
-  letter-spacing: -0.032em;
+  letter-spacing: var(--display-tracking);
   color: #FFFFFF;
 }
 
